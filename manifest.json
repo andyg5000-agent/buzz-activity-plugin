@@ -1,0 +1,25 @@
+{
+  "id": "blueoi.buzz-activity",
+  "name": "Activity Index",
+  "apiVersion": 1,
+  "description": "One page across every community you have joined: the threads you are working on, your mentions, and unread activity, each one a click away from the thread it came from.",
+  "discovery": {
+    "category": "productivity",
+    "tags": [
+      "tasks",
+      "messaging"
+    ]
+  },
+  "updates": {
+    "defaultEnabled": true
+  },
+  "host": {
+    "processes": [
+      {
+        "id": "buzz",
+        "program": "buzz",
+        "bundled": true
+      }
+    ]
+  }
+}
